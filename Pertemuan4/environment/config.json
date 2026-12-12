@@ -1,0 +1,18 @@
+{
+  "server": {
+    "port": ":8080"
+  },
+  "database": {
+    "postgre": {
+      "url": "postgres://postgres:12345678@127.0.0.1:5432/tugas4_golang_nusacode?sslmode=disable",
+      "auto_migrate": true
+    }
+  },
+  "redis": {
+    "enabled": false,
+    "host": "127.0.0.1:6379",
+    "password": "",
+    "db": 0,
+    "ttl_minute": 10
+  }
+}
